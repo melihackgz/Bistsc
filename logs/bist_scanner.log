@@ -1,0 +1,4 @@
+2026-12-04 10:52:21,336 | WARNING | data.sources | yfinance yüklü değil: No module named 'yfinance'
+2026-12-04 10:52:21,336 | INFO | data.sources | tvDatafeed yüklü değil veya başlatılamadı: No module named 'tvDatafeed'
+2026-12-04 10:52:21,336 | INFO | data.sources | tradingview_ta yüklü değil: No module named 'tradingview_ta'
+2026-12-04 10:52:21,415 | ERROR | notifier | Telegram gönderim hatası: HTTPSConnectionPool(host='api.telegram.org'): Max retries exceeded with url: /bot***/sendMessage
